@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "dj_nightclub:dj_table"
+    },
+    "title": {
+      "translate": "advancements.dj_nightclub.root.title"
+    },
+    "description": {
+      "translate": "advancements.dj_nightclub.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "dj_nightclub:textures/block/disco_tile.png"
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dj_nightclub:rgb_led"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

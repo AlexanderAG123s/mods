@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sammwy.peralove.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "peralove.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+    "PeraLoveOSMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

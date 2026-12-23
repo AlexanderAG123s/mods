@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "dj_nightclub:block/wash_light"
+    },
+    "facing=down": {
+      "model": "dj_nightclub:block/wash_light",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "dj_nightclub:block/wash_light",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "dj_nightclub:block/wash_light",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dj_nightclub:block/wash_light",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east": {
+      "model": "dj_nightclub:block/wash_light",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

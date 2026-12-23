@@ -1,0 +1,34 @@
+{
+  "parent": "dj_nightclub:root",
+  "display": {
+    "icon": {
+      "item": "dj_nightclub:blaze_rum"
+    },
+    "title": {
+      "translate": "advancements.dj_nightclub.cocktail.title"
+    },
+    "description": {
+      "translate": "advancements.dj_nightclub.cocktail.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dj_nightclub:blaze_rum",
+              "dj_nightclub:ender_mojito",
+              "dj_nightclub:slime_shot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

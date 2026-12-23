@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    "PWP"
+  ],
+  "key": {
+    "P": {
+      "item": "dj_nightclub:vip_post"
+    },
+    "W": {
+      "item": "minecraft:red_wool"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "dj_nightclub:vip_gate"
+  }
+}

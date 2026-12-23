@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dj_nightclub:block/cocktail_shaker"
+    },
+    "facing=east": {
+      "model": "dj_nightclub:block/cocktail_shaker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dj_nightclub:block/cocktail_shaker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dj_nightclub:block/cocktail_shaker",
+      "y": 270
+    }
+  }
+}

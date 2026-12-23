@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "dj_nightclub:block/dj_booth_side",
+    "front": "dj_nightclub:block/dj_booth_front",
+    "side": "dj_nightclub:block/dj_booth_side",
+    "left": "dj_nightclub:block/dj_booth_side_left",
+    "right": "dj_nightclub:block/dj_booth_side_right",
+    "top": "dj_nightclub:block/dj_booth_side_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front",
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#right",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#left",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "south": {
+          "texture": "#side",
+          "cullface": "south"
+        },
+        "down": {
+          "texture": "#side",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

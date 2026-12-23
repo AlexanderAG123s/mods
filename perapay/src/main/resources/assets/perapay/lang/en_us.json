@@ -1,0 +1,8 @@
+{
+  "item.perapay.debit_card": "PeraPay Debit Card",
+  "item.perapay.pos_terminal": "Portable POS Terminal",
+  "block.perapay.atm": "ATM Cash Machine",
+  "block.perapay.vending_machine": "NFC Vending Machine",
+  "itemGroup.perapay.perapay_tab": "PeraPay: Banking & Cards"
+}
+

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dj_nightclub:block/stage"
+    },
+    "type=top": {
+      "model": "dj_nightclub:block/stage_top"
+    },
+    "type=double": {
+      "model": "dj_nightclub:block/stage_double"
+    }
+  }
+}

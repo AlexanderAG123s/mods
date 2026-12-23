@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "##",
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "dj_nightclub:acoustic_panel"
+    }
+  },
+  "result": {
+    "count": 3,
+    "item": "dj_nightclub:acoustic_door"
+  }
+}

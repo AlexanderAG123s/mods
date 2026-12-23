@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "dj_nightclub:block/subwoofer_front",
+    "side": "dj_nightclub:block/subwoofer_side",
+    "top": "dj_nightclub:block/subwoofer_side"
+  }
+}

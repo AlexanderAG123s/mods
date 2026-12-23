@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "dj_nightclub:polished_nightclub"
+  },
+  "result": {
+    "count": 1,
+    "item": "dj_nightclub:polished_nightclub_brick_wall"
+  }
+}

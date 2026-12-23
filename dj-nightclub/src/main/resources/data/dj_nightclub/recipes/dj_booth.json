@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TLT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "dj_nightclub:polished_nightclub"
+    },
+    "L": {
+      "item": "dj_nightclub:rgb_led"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "dj_nightclub:dj_booth"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "SLS",
+    "SSS"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "S": {
+      "item": "minecraft:smooth_stone"
+    },
+    "L": {
+      "item": "dj_nightclub:rgb_led"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "dj_nightclub:bar_counter"
+  }
+}

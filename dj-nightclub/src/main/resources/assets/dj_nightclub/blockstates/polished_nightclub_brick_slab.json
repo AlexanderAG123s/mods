@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dj_nightclub:block/polished_nightclub_brick_slab"
+    },
+    "type=top": {
+      "model": "dj_nightclub:block/polished_nightclub_brick_slab_top"
+    },
+    "type=double": {
+      "model": "dj_nightclub:block/polished_nightclub_bricks"
+    }
+  }
+}

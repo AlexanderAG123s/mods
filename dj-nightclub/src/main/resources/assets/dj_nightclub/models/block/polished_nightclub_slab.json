@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "dj_nightclub:block/polished_nightclub",
+    "top": "dj_nightclub:block/polished_nightclub",
+    "side": "dj_nightclub:block/polished_nightclub"
+  }
+}

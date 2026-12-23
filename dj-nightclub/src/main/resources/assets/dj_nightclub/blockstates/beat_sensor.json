@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "dj_nightclub:block/beat_sensor"
+    },
+    "powered=true": {
+      "model": "dj_nightclub:block/beat_sensor_on"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sammwy.retrocraftcinebloco.mixin",
+  "plugin": "com.sammwy.retrocraftcinebloco.mixin.BridgeMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "retrocraft_cinebloco.refmap.json",
+  "mixins": [
+    "PhoneVoicePluginMixin"
+  ],
+  "client": [
+    "PeraOSMixin",
+    "TelaMixin",
+    "Celular3DMixin",
+    "PeraScreenMixin",
+    "CallClientVoiceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

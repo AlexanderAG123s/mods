@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,type=bottom": {
+      "model": "dj_nightclub:block/dj_booth_slab"
+    },
+    "facing=north,type=top": {
+      "model": "dj_nightclub:block/dj_booth_slab_top"
+    },
+    "facing=north,type=double": {
+      "model": "dj_nightclub:block/dj_booth"
+    },
+    "facing=east,type=bottom": {
+      "model": "dj_nightclub:block/dj_booth_slab",
+      "y": 90
+    },
+    "facing=east,type=top": {
+      "model": "dj_nightclub:block/dj_booth_slab_top",
+      "y": 90
+    },
+    "facing=east,type=double": {
+      "model": "dj_nightclub:block/dj_booth",
+      "y": 90
+    },
+    "facing=south,type=bottom": {
+      "model": "dj_nightclub:block/dj_booth_slab",
+      "y": 180
+    },
+    "facing=south,type=top": {
+      "model": "dj_nightclub:block/dj_booth_slab_top",
+      "y": 180
+    },
+    "facing=south,type=double": {
+      "model": "dj_nightclub:block/dj_booth",
+      "y": 180
+    },
+    "facing=west,type=bottom": {
+      "model": "dj_nightclub:block/dj_booth_slab",
+      "y": 270
+    },
+    "facing=west,type=top": {
+      "model": "dj_nightclub:block/dj_booth_slab_top",
+      "y": 270
+    },
+    "facing=west,type=double": {
+      "model": "dj_nightclub:block/dj_booth",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "dj_nightclub:block/floor_pad_face",
+    "side": "dj_nightclub:block/floor_pad_side",
+    "bottom": "dj_nightclub:block/floor_pad_side"
+  }
+}

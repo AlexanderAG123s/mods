@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "NLN",
+    "NLN",
+    "NLN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "L": {
+      "item": "dj_nightclub:rgb_led"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "dj_nightclub:led_bar"
+  }
+}

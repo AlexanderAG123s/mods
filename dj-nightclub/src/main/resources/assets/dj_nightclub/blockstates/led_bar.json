@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "dj_nightclub:block/led_bar"
+    },
+    "axis=z": {
+      "model": "dj_nightclub:block/led_bar",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "dj_nightclub:block/led_bar",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

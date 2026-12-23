@@ -1,0 +1,65 @@
+# ==============================================================================
+# Sensible / Raspberry Pi / Bash / Scripts locales (NUNCA subir a GitHub)
+# ==============================================================================
+*.sh
+*.bat
+*.ps1
+*.md
+!README.md
+*.service
+*.key
+*.pem
+*.pub
+*.ppk
+.env
+.env.*
+*secret*
+*token*
+*credentials*
+*.md
+*.bat
+
+# Scripts y configs de despliegue / bots de la Raspi
+raspi-discord-bot/
+raspi-peraupdater-http/
+raspi_deploy_config.json
+deploy_raspi.py
+publish_peraupdater.py
+bot_config.json
+panel_state.json
+server-manager/manager-config.json
+
+# ==============================================================================
+# Binarios pesados, packs y dependencias externas
+# ==============================================================================
+mods-server/
+Cinebloco/
+Mobile-Networks/
+Voice Chat/
+scratch_class/
+backup-1.21.1/
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+*.rar
+*.zip
+*.tar.gz
+
+# ==============================================================================
+# Builds, caches y artefactos locales
+# ==============================================================================
+.gradle/
+**/build/
+**/bin/
+**/out/
+**/run/
+**/node_modules/
+__pycache__/
+*.pyc
+*.log
+*.hprof
+.idea/
+.vscode/
+.settings/
+*.iml
+retrocraft/
+release_staging/

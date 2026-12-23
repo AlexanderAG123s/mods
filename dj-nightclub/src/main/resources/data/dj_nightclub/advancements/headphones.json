@@ -1,0 +1,38 @@
+{
+  "parent": "dj_nightclub:first_track",
+  "display": {
+    "icon": {
+      "item": "dj_nightclub:headphones"
+    },
+    "title": {
+      "translate": "advancements.dj_nightclub.headphones.title"
+    },
+    "description": {
+      "translate": "advancements.dj_nightclub.headphones.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "worn": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": "dj_nightclub:headphones"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

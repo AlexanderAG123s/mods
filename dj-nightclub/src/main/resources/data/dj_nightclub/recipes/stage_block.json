@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": {
+      "item": "dj_nightclub:stage"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "dj_nightclub:stage_block"
+  }
+}

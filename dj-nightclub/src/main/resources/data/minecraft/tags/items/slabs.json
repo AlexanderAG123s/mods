@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "dj_nightclub:acoustic_panel_slab",
+    "dj_nightclub:polished_nightclub_slab",
+    "dj_nightclub:polished_nightclub_brick_slab",
+    "dj_nightclub:dj_booth_slab"
+  ]
+}

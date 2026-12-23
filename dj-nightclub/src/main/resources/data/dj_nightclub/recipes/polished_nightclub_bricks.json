@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "dj_nightclub:polished_nightclub"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "dj_nightclub:polished_nightclub_bricks"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PNP",
+    "NSN",
+    "PNP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "N": {
+      "item": "minecraft:note_block"
+    },
+    "S": {
+      "item": "dj_nightclub:speaker"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "dj_nightclub:subwoofer"
+  }
+}

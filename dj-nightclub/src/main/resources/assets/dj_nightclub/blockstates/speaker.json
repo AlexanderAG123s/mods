@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dj_nightclub:block/speaker",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "dj_nightclub:block/speaker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dj_nightclub:block/speaker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dj_nightclub:block/speaker",
+      "y": 270
+    }
+  }
+}

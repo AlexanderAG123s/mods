@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "dj_nightclub:block/polished_nightclub_bricks",
+    "top": "dj_nightclub:block/polished_nightclub_bricks",
+    "side": "dj_nightclub:block/polished_nightclub_bricks"
+  }
+}

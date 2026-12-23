@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sammwy.perapay.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "perapay.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+    "PeraPayOSMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

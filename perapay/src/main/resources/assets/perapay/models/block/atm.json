@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "perapay:block/atm_top",
+    "up": "perapay:block/atm_top",
+    "north": "perapay:block/atm_front",
+    "south": "perapay:block/atm_side",
+    "west": "perapay:block/atm_side",
+    "east": "perapay:block/atm_side",
+    "particle": "perapay:block/atm_side"
+  }
+}
+

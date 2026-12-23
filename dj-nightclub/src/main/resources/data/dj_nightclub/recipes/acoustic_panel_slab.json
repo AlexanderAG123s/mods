@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "dj_nightclub:acoustic_panel"
+    }
+  },
+  "result": {
+    "count": 6,
+    "item": "dj_nightclub:acoustic_panel_slab"
+  }
+}

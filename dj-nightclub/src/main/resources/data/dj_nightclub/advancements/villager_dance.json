@@ -1,0 +1,23 @@
+{
+  "parent": "dj_nightclub:first_track",
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "advancements.dj_nightclub.villager_dance.title"
+    },
+    "description": {
+      "translate": "advancements.dj_nightclub.villager_dance.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

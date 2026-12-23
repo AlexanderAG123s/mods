@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "facing=north": { "model": "perapay:block/vending_machine" },
+    "facing=south": { "model": "perapay:block/vending_machine", "y": 180 },
+    "facing=west":  { "model": "perapay:block/vending_machine", "y": 270 },
+    "facing=east":  { "model": "perapay:block/vending_machine", "y": 90 }
+  }
+}
+

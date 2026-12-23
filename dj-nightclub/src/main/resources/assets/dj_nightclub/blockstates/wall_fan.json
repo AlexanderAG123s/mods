@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dj_nightclub:block/wall_fan"
+    },
+    "facing=east": {
+      "model": "dj_nightclub:block/wall_fan",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "dj_nightclub:block/wall_fan",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "dj_nightclub:block/wall_fan",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "dj_nightclub:block/wall_fan",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "dj_nightclub:block/wall_fan",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "item.perapay.debit_card": "Tarjeta de Débito PeraPay",
+  "item.perapay.pos_terminal": "Datáfono POS Portátil",
+  "block.perapay.atm": "Cajero Automático ATM",
+  "block.perapay.vending_machine": "Máquina Expendedora NFC",
+  "itemGroup.perapay.perapay_tab": "PeraPay: Finanzas & Tarjetas"
+}
+

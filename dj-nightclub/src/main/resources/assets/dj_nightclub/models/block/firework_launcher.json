@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "dj_nightclub:block/firework_launcher_front",
+    "side": "dj_nightclub:block/firework_launcher_side",
+    "bottom": "dj_nightclub:block/firework_launcher_back"
+  }
+}

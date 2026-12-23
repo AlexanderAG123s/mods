@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dj_nightclub:block/rgb_torch"
+  }
+}

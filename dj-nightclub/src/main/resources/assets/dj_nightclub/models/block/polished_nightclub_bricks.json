@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "dj_nightclub:block/polished_nightclub_bricks"
+  }
+}

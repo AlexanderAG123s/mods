@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "perapay:block/vending_top",
+    "up": "perapay:block/vending_top",
+    "north": "perapay:block/vending_front",
+    "south": "perapay:block/vending_side",
+    "west": "perapay:block/vending_side",
+    "east": "perapay:block/vending_side",
+    "particle": "perapay:block/vending_side"
+  }
+}
+

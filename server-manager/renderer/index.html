@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crafty Suite — Server & Mod Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700&family=JetBrains+Mono:wght@400;450;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="window-shell">
+        <!-- SLEEK LINEAR-STYLE SIDEBAR -->
+        <aside class="sidebar">
+            <!-- Sidebar Header / Workspace Identifier -->
+            <div class="workspace-header">
+                <div class="workspace-avatar">
+                    <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                        <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                        <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                        <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                        <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                    </svg>
+                </div>
+                <div class="workspace-meta">
+                    <div class="workspace-title">Retrocraft Server</div>
+                    <div class="workspace-sub">Forge 1.20.1 • Local</div>
+                </div>
+                <div class="server-status-pill stopped" id="sidebar-status-pill">
+                    <span class="status-dot"></span>
+                    <span class="status-label" id="sidebar-status-text">Detenido</span>
+                </div>
+            </div>
+
+            <!-- Server Quick Power Bar -->
+            <div class="server-power-bar">
+                <button class="power-btn btn-start" id="btn-sidebar-start" title="Iniciar Servidor">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                    <span>Iniciar</span>
+                </button>
+                <button class="power-btn btn-restart" id="btn-sidebar-restart" title="Reiniciar Servidor">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+                    <span>Reiniciar</span>
+                </button>
+                <button class="power-btn btn-stop" id="btn-sidebar-stop" title="Detener Servidor">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><rect x="5" y="5" width="14" height="14" rx="2"></rect></svg>
+                    <span>Detener</span>
+                </button>
+            </div>
+
+            <!-- Navigation Sections -->
+            <div class="nav-group">
+                <div class="nav-group-title">Servidor</div>
+                <button class="nav-item active" data-tab="dashboard">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" data-tab="console">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                    <span>Consola Terminal</span>
+                </button>
+                <button class="nav-item" data-tab="properties">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    <span>Configuración</span>
+                </button>
+            </div>
+
+            <div class="nav-group">
+                <div class="nav-group-title">Ecosistema & Mods</div>
+                <button class="nav-item" data-tab="mods">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    <span>Gestor de Mods</span>
+                    <span class="count-pill" id="badge-mods-count">0</span>
+                </button>
+                <button class="nav-item" data-tab="deploy">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v8"></path><path d="m4.93 10.93 1.41 1.41"></path><path d="M2 18h2"></path><path d="M20 18h2"></path><path d="m19.07 10.93-1.41 1.41"></path><path d="M22 22H2"></path><path d="m16 6-4-4-4 4"></path><path d="M16 18a4 4 0 0 0-8 0"></path></svg>
+                    <span>Actualizaciones</span>
+                    <span class="subtle-dot" id="dot-update"></span>
+                </button>
+                <button class="nav-item" data-tab="backups">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+                    <span>Backups</span>
+                </button>
+            </div>
+
+            <div class="nav-group mt-auto">
+                <button class="nav-item" data-tab="settings">
+                    <svg class="nav-svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+                    <span>Ajustes</span>
+                </button>
+            </div>
+
+            <!-- Footer Specs -->
+            <div class="sidebar-footer">
+                <div class="footer-metric">
+                    <span class="metric-dim">RAM</span>
+                    <span class="metric-bright" id="val-top-ram">0 MB</span>
+                </div>
+                <div class="footer-metric">
+                    <span class="metric-dim">PLAYERS</span>
+                    <span class="metric-bright" id="val-top-players">0</span>
+                </div>
+                <div class="footer-metric">
+                    <span class="metric-dim">UPTIME</span>
+                    <span class="metric-bright" id="sidebar-uptime-text">00:00:00</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN STAGE -->
+        <main class="main-stage">
+            <!-- HEADER BAR -->
+            <header class="stage-header">
+                <div class="stage-path">
+                    <span class="path-root">server</span>
+                    <span class="path-sep">/</span>
+                    <span class="path-current" id="page-title">Dashboard</span>
+                </div>
+
+                <div class="header-actions">
+                    <button class="btn-clean" id="btn-open-mods-folder">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        <span>Abrir mods</span>
+                    </button>
+                    <button class="btn-clean accent" id="btn-quick-deploy">
+                        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        <span>Desplegar actualización</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- SCROLLABLE CANVAS -->
+            <div class="stage-canvas">
+
+                <!-- 1. DASHBOARD -->
+                <section class="tab-view active" id="view-dashboard">
+                    <!-- Top Telemetry Row -->
+                    <div class="telemetry-strip">
+                        <div class="telemetry-cell">
+                            <span class="tel-label">Estado</span>
+                            <div class="tel-value-row">
+                                <span class="state-indicator-dot stopped" id="dash-state-dot"></span>
+                                <span class="tel-value" id="metric-server-status">Detenido</span>
+                            </div>
+                            <span class="tel-hint" id="metric-server-pid">Sin proceso activo</span>
+                        </div>
+
+                        <div class="telemetry-cell">
+                            <span class="tel-label">Uso de Memoria</span>
+                            <div class="tel-value-row">
+                                <span class="tel-value" id="metric-ram-usage">0 MB</span>
+                            </div>
+                            <div class="micro-progress">
+                                <div class="micro-progress-fill" id="metric-ram-bar" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="telemetry-cell">
+                            <span class="tel-label">Jugadores</span>
+                            <div class="tel-value-row">
+                                <span class="tel-value" id="metric-players-count">0</span>
+                                <span class="tel-denom">/ 20</span>
+                            </div>
+                            <span class="tel-hint">En línea ahora</span>
+                        </div>
+
+                        <div class="telemetry-cell">
+                            <span class="tel-label">Paridad de Mods</span>
+                            <div class="tel-value-row">
+                                <span class="tel-value" id="metric-retro-status">Sincronizado</span>
+                            </div>
+                            <span class="tel-hint" id="metric-retro-sub">Dynamic Island & ELO activos</span>
+                        </div>
+                    </div>
+
+                    <!-- Split Console & Player Grid -->
+                    <div class="split-pane">
+                        <div class="pane-column flex-2">
+                            <div class="pane-header">
+                                <span class="pane-title">Registro en Vivo</span>
+                                <button class="btn-text-link" id="link-go-console">Ver terminal completo →</button>
+                            </div>
+                            <div class="stream-terminal" id="dashboard-mini-console">
+                                <div class="terminal-row sys">[Sistema] Listo. Inicia el servidor para comenzar el stream.</div>
+                            </div>
+                        </div>
+
+                        <div class="pane-column flex-1">
+                            <div class="pane-header">
+                                <span class="pane-title">Jugadores en Sesión</span>
+                            </div>
+                            <div class="player-roster" id="dashboard-players-list">
+                                <div class="roster-empty">No hay jugadores conectados</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. CONSOLE -->
+                <section class="tab-view" id="view-console">
+                    <div class="terminal-viewport">
+                        <div class="terminal-ctrl-bar">
+                            <div class="ctrl-group">
+                                <button class="filter-tab active" data-filter="all">Todos</button>
+                                <button class="filter-tab" data-filter="info">Info</button>
+                                <button class="filter-tab" data-filter="warn">Warn</button>
+                                <button class="filter-tab" data-filter="error">Error</button>
+                            </div>
+                            <div class="ctrl-group">
+                                <label class="subtle-checkbox">
+                                    <input type="checkbox" id="chk-autoscroll" checked>
+                                    <span>Auto-scroll</span>
+                                </label>
+                                <button class="btn-subtle" id="btn-clear-console">Limpiar</button>
+                                <button class="btn-subtle" id="btn-copy-console">Copiar</button>
+                            </div>
+                        </div>
+
+                        <div class="terminal-stream" id="full-terminal"></div>
+
+                        <div class="terminal-prompt-line">
+                            <span class="prompt-chevron">›</span>
+                            <input type="text" id="terminal-input" placeholder="Comando de Minecraft (ej. /say, op, save-all, stop)..." autocomplete="off" spellcheck="false">
+                            <button class="btn-prompt-send" id="btn-send-cmd">Ejecutar</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. MODS LIST -->
+                <section class="tab-view" id="view-mods">
+                    <div class="filter-toolbar">
+                        <div class="search-input-wrap">
+                            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="text" id="input-search-mods" placeholder="Filtrar por nombre o archivo...">
+                        </div>
+                        <div class="toolbar-stats" id="mods-summary-text">Cargando módulos...</div>
+                        <button class="btn-clean" id="btn-refresh-mods">
+                            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                            <span>Refrescar</span>
+                        </button>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table" id="table-mods">
+                            <thead>
+                                <tr>
+                                    <th style="width: 50px;">Activo</th>
+                                    <th>Módulo</th>
+                                    <th>Archivo</th>
+                                    <th style="width: 100px;">Tamaño</th>
+                                    <th style="width: 160px;">Modificado</th>
+                                    <th style="width: 120px;">Tipo</th>
+                                    <th style="width: 60px; text-align: right;"></th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-mods">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 4. DEPLOY / UPDATES -->
+                <section class="tab-view" id="view-deploy">
+                    <div class="deploy-layout">
+                        <div class="deploy-spec-pane">
+                            <div class="pane-title">Sincronización de Código Fuente</div>
+                            <p class="pane-desc">Compila en caliente los cambios de <code>retrocraft</code> y <code>retrocraft-cinebloco</code> y actualiza los binarios en la carpeta de mods del servidor.</p>
+
+                            <div class="diff-matrix">
+                                <div class="diff-block">
+                                    <div class="diff-header">
+                                        <span class="diff-name">Retrocraft Core</span>
+                                        <span class="diff-state" id="dep-retro-badge">-</span>
+                                    </div>
+                                    <div class="diff-spec"><span>Compilado local:</span> <span class="mono" id="dep-retro-built">-</span></div>
+                                    <div class="diff-spec"><span>En el servidor:</span> <span class="mono" id="dep-retro-installed">-</span></div>
+                                </div>
+
+                                <div class="diff-block">
+                                    <div class="diff-header">
+                                        <span class="diff-name">Bridge CineBloco</span>
+                                        <span class="diff-state" id="dep-bridge-badge">-</span>
+                                    </div>
+                                    <div class="diff-spec"><span>Compilado local:</span> <span class="mono" id="dep-bridge-built">-</span></div>
+                                    <div class="diff-spec"><span>En el servidor:</span> <span class="mono" id="dep-bridge-installed">-</span></div>
+                                </div>
+                            </div>
+
+                            <div class="options-selector">
+                                <div class="selector-title">Modo de Despliegue</div>
+                                <label class="selector-item">
+                                    <input type="radio" name="deployMode" value="full" checked>
+                                    <div class="selector-text">
+                                        <strong>Compilación Completa</strong>
+                                        <span>Recompila Core y Bridge mod desde Gradle y sustituye JARs.</span>
+                                    </div>
+                                </label>
+                                <label class="selector-item">
+                                    <input type="radio" name="deployMode" value="bridge">
+                                    <div class="selector-text">
+                                        <strong>Solo Bridge CineBloco</strong>
+                                        <span>Compila únicamente la capa de aplicaciones de PeraOS y HUD.</span>
+                                    </div>
+                                </label>
+                                <label class="selector-item">
+                                    <input type="radio" name="deployMode" value="quick">
+                                    <div class="selector-text">
+                                        <strong>Copia Rápida (-SkipBuild)</strong>
+                                        <span>Instala los binarios ya construidos sin recompilar (~1s).</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <button class="btn-execute-deploy" id="btn-trigger-deploy">
+                                <span>Ejecutar Actualización</span>
+                            </button>
+                        </div>
+
+                        <div class="deploy-stream-pane">
+                            <div class="stream-header">
+                                <span class="stream-title">Salida del Pipeline</span>
+                                <button class="btn-subtle" id="btn-clear-build-log">Limpiar</button>
+                            </div>
+                            <div class="stream-body" id="build-terminal">
+                                <div class="terminal-row sys">Esperando orden de compilación...</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. SERVER PROPERTIES -->
+                <section class="tab-view" id="view-properties">
+                    <div class="settings-sheet">
+                        <div class="sheet-header">
+                            <div>
+                                <h3 class="sheet-title">Parámetros de Servidor</h3>
+                                <p class="sheet-desc">Modifica directamente los valores de <code>server.properties</code> sin editar el archivo plano.</p>
+                            </div>
+                            <button class="btn-clean accent" id="btn-save-properties">Guardar y Aplicar</button>
+                        </div>
+
+                        <div class="properties-flow" id="properties-form">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. BACKUPS -->
+                <section class="tab-view" id="view-backups">
+                    <div class="filter-toolbar">
+                        <input type="text" id="backup-label" placeholder="Etiqueta del backup (ej. pre-torneo-evo)" class="clean-input flex-1">
+                        <button class="btn-clean accent" id="btn-create-backup">
+                            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            <span>Crear Backup</span>
+                        </button>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Copia de Seguridad</th>
+                                    <th>Fecha de Creación</th>
+                                    <th>Tamaño</th>
+                                    <th style="width: 60px; text-align: right;"></th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-backups">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 7. SETTINGS -->
+                <section class="tab-view" id="view-settings">
+                    <div class="settings-sheet">
+                        <div class="sheet-header">
+                            <div>
+                                <h3 class="sheet-title">Ajustes del Entorno</h3>
+                                <p class="sheet-desc">Rutas del sistema local, asignación de memoria y parámetros JVM.</p>
+                            </div>
+                            <button class="btn-clean accent" id="btn-save-settings">Guardar Ajustes</button>
+                        </div>
+
+                        <div class="form-rows">
+                            <div class="field-row">
+                                <label class="field-label">Directorio de la Instancia / Servidor</label>
+                                <div class="field-control-wrap">
+                                    <input type="text" id="cfg-server-dir" class="clean-input">
+                                    <button class="btn-subtle" id="btn-browse-server-dir">Examinar</button>
+                                </div>
+                            </div>
+
+                            <div class="field-row">
+                                <label class="field-label">Directorio de Mods</label>
+                                <div class="field-control-wrap">
+                                    <input type="text" id="cfg-mods-dir" class="clean-input">
+                                    <button class="btn-subtle" id="btn-browse-mods-dir">Examinar</button>
+                                </div>
+                            </div>
+
+                            <div class="field-row-split">
+                                <div class="field-col">
+                                    <label class="field-label">Ejecutable de Java</label>
+                                    <input type="text" id="cfg-java-path" class="clean-input" placeholder="java">
+                                </div>
+                                <div class="field-col">
+                                    <label class="field-label">Archivo JAR Principal</label>
+                                    <input type="text" id="cfg-server-jar" class="clean-input" placeholder="Server.jar">
+                                </div>
+                            </div>
+
+                            <div class="field-row-split">
+                                <div class="field-col">
+                                    <label class="field-label">RAM Mínima (-Xms)</label>
+                                    <div class="input-unit">
+                                        <input type="number" id="cfg-min-ram" class="clean-input" min="1" max="64">
+                                        <span class="unit-text">GB</span>
+                                    </div>
+                                </div>
+                                <div class="field-col">
+                                    <label class="field-label">RAM Máxima (-Xmx)</label>
+                                    <div class="input-unit">
+                                        <input type="number" id="cfg-max-ram" class="clean-input" min="1" max="64">
+                                        <span class="unit-text">GB</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="field-row">
+                                <label class="field-label">Argumentos Adicionales de JVM</label>
+                                <input type="text" id="cfg-custom-jvm" class="clean-input" placeholder="-XX:+UseG1GC -XX:+ParallelRefProcEnabled">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Minimalist HUD Toast Notification -->
+    <div class="toast-capsule" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

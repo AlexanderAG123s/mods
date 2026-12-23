@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="dj_nightclub"
+version="1.4.0"
+displayName="DJ Nightclub"
+logoFile="dj_nightclub_logo.png"
+authors="ManuelBoteZ"
+description='''
+A full DJ booth and nightclub for Minecraft: two decks with a real mixer (EQ, filter, effects,
+tempo, headphone cue, vinyl scratching), RGB lights that color the world, moving spotlights,
+lasers, floor pads, a mirror ball, smoke, flame and confetti machines, and lighting and pyro
+desks that sync to the music. Songs from your folder are shared with everyone on the server.
+'''
+
+[[dependencies.dj_nightclub]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dj_nightclub]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

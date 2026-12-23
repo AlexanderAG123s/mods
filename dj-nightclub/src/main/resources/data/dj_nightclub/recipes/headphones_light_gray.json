@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "dj_nightclub_headphones",
+  "pattern": [
+    "III",
+    "W W"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "minecraft:light_gray_wool"
+    }
+  },
+  "result": {
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": {
+        "rgb": 10329495,
+        "show_in_tooltip": false
+      }
+    },
+    "item": "dj_nightclub:headphones"
+  }
+}

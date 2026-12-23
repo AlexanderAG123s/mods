@@ -1,0 +1,23 @@
+{
+  "parent": "dj_nightclub:root",
+  "display": {
+    "icon": {
+      "item": "dj_nightclub:disco_spotlight"
+    },
+    "title": {
+      "translate": "advancements.dj_nightclub.all_lights.title"
+    },
+    "description": {
+      "translate": "advancements.dj_nightclub.all_lights.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

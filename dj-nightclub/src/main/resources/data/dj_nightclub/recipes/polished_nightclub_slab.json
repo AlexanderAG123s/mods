@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "dj_nightclub:polished_nightclub"
+    }
+  },
+  "result": {
+    "count": 6,
+    "item": "dj_nightclub:polished_nightclub_slab"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "dj_nightclub:block/acoustic_door_bottom",
+    "top": "dj_nightclub:block/acoustic_door_top"
+  }
+}

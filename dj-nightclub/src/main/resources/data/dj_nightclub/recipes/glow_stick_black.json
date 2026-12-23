@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "dj_nightclub_glow_stick",
+  "ingredients": [
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "dj_nightclub:rgb_led"
+    },
+    {
+      "item": "minecraft:black_wool"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": "{GlowStick:{Colors:[I;1908001],Mode:0}}"
+    },
+    "item": "dj_nightclub:glow_stick"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "dj_nightclub:speaker",
+    "dj_nightclub:bar_counter",
+    "dj_nightclub:subwoofer",
+    "dj_nightclub:cocktail_shaker"
+  ]
+}
